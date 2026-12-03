@@ -128,3 +128,9 @@ python3 tools/wiiu_port/pack_console.py --help
 ## Legal Notice
 
 Buckshot Roulette is copyright Mike Klubnika / CRITICAL REFLEX. Nintendo Wii U is a trademark of Nintendo Co., Ltd. This project is an independent, unofficial technical port integration layer containing no copyrighted game assets, scripts, or proprietary Nintendo SDK files.
+
+## License
+
+Released under the **MIT License** — see [LICENSE](LICENSE).
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from its use.
