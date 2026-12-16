@@ -125,6 +125,16 @@ python3 tools/wiiu_port/pack_console.py --help
 - **No Included Assets**: Boot logos, splash video (`bootLogoTex.tga`, `bootMovie.h264`), title icons, fonts, meshes, textures, audio, and game scripts must be provided from a legal copy of the game.
 - **Third-Party Wii U Packing**: Generating encrypted `.app`/`.h3`/`.tik`/`.tmd` WUP install packages requires an external NUSPacker tool and your own Wii U common key; neither is included in this repository.
 
+## Parhelio Links & Support
+
+- **Website:** [parhelio.ru](https://parhelio.ru) (RU/CIS) · [global.parhelio.ru](https://global.parhelio.ru) (Global)
+- **Documentation:** [Buckshot Roulette on Wii U (RU)](https://parhelio.ru/docs/games/buckshot-roulette/) · [EN](https://parhelio.ru/docs/en/games/buckshot-roulette/)
+- **Parhelio Launcher:** [parhelio.ru/#launcher](https://parhelio.ru/#launcher)
+- **Support / Donate:** [Boosty](https://boosty.to/parhelios/donate) · [ЮMoney](https://yoomoney.ru/to/4100119696403242)
+- **Contact:** [help@parhelio.ru](mailto:help@parhelio.ru)
+
+Independent project, not affiliated with Nintendo or original rights holders.
+
 ## Legal Notice
 
 Buckshot Roulette is copyright Mike Klubnika / CRITICAL REFLEX. Nintendo Wii U is a trademark of Nintendo Co., Ltd. This project is an independent, unofficial technical port integration layer containing no copyrighted game assets, scripts, or proprietary Nintendo SDK files.
